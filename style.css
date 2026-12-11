@@ -228,3 +228,13 @@ footer {
   letter-spacing: -0.02em;
   margin: 0;
 }
+
+/* Revision details */
+.tools, .status, .learned, .private { margin: 0 0 12px; font-size: 0.95rem; max-width: 62ch; }
+.tools span, .status span, .learned span {
+  display: block; font-family: var(--display); font-weight: 700; font-size: 0.95rem; color: var(--ink);
+}
+.tools, .status, .learned { color: var(--muted); }
+.private { color: var(--muted); font-style: italic; }
+.contrib { margin: 0 0 16px; padding-left: 1.2em; max-width: 62ch; }
+.contrib li { margin-bottom: 6px; }

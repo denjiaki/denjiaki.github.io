@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -37,6 +37,14 @@
         <p class="dates">June to September 2026</p>
         <p class="meta"><span class="chip solo">Individual</span></p>
         <p class="desc">I built Margin, an internal tool that collects team survey data on developer productivity.</p>
+        <ul class="contrib">
+          <li>Designed the MySQL schema, with roles for administrators, account managers, team leaders and members.</li>
+          <li>Built weekly team check-ins and periodic member surveys across the five SPACE dimensions.</li>
+          <li>Added dashboards, exportable reports and an AI layer that answers questions about the results in plain language.</li>
+          <li>Packaged it as one self-hosted Docker container, with end-to-end tests in Playwright.</li>
+        </ul>
+        <p class="learned"><span>What I learned</span> How to turn a manual Excel process into a real product: gathering requirements, modeling role-based access, and planning for deployment inside a company network.</p>
+        <p class="tools"><span>Built with</span> React, Vite, Node.js, Express, MySQL, Docker, Playwright, OpenAI and Anthropic APIs</p>
       </div>
       <div class="frame">
         <img class="shot-img" src="images/margin.jpg" alt="Margin product page with a sample team dashboard" width="1440" height="900">
@@ -55,6 +63,7 @@
         <h3>Fleet Guard</h3>
         <p class="meta"><span class="chip solo">Individual</span>Role: creator and developer</p>
         <p class="desc">Fleet Guard is a Paseo plugin I built that keeps Claude Code sessions going past their limits by handing the work to another model, then returning it to Claude after a cooldown.</p>
+        <p class="tools"><span>Built with</span> Node.js, TypeScript, C#, PowerShell</p>
         <a class="code-link" href="https://github.com/denjiaki/fleet-guard">See the code on GitHub</a>
       </article>
 
@@ -65,6 +74,9 @@
         <h3>Nova</h3>
         <p class="meta"><span class="chip solo">Individual</span>Work in progress. Role: creator and developer</p>
         <p class="desc">Nova is an AI companion mod for Minecraft 1.21.1 that I grew from the open-source Steve AI project, where players give it plain requests like farming, building or guarding.</p>
+        <p class="status"><span>Status</span> Early public preview. Working today: mining, gathering and delivery, recursive crafting, multi-floor farming, building, bodyguard combat and fleet-wide commands. It is field tested in a development world with about 220 mods.</p>
+        <p class="tools"><span>Built with</span> Java, NeoForge 1.21.1, Gradle, LLM planning through Groq, OpenAI, Gemini or a local model</p>
+        <p class="private">Source code is private. Available on request.</p>
       </article>
 
       <article>
@@ -72,8 +84,11 @@
           <img class="shot-img" src="images/home-assistant.jpg" alt="Home Assistant capstone cover graphic with a rover" width="1440" height="900" loading="lazy">
         </div>
         <h3>Home Assistant</h3>
-        <p class="meta"><span class="chip team">Team</span>Senior capstone. Role: AI, conversation and vision</p>
+        <p class="meta"><span class="chip team">Team of 10</span>Senior capstone. Role: AI, conversation and vision</p>
         <p class="desc">Home Assistant is our capstone home robot, where I work on the rover's conversation and AI vision, help with the mobile app, and am taking over the home assistant server.</p>
+        <p class="status"><span>Status</span> In progress. The team of five computer science and five engineering students has defined the rover's features on a shared board and split them by owner.</p>
+        <p class="tools"><span>Built with</span> ROS2, LIDAR, computer vision, LLMs, Home Assistant OS, mobile app</p>
+        <p class="private">Source code is private. Available on request.</p>
       </article>
 
       <article>
@@ -81,8 +96,10 @@
           <img class="shot-img" src="images/hestia.jpg" alt="Hestia pitch slide introducing the iPhone app" width="1440" height="900" loading="lazy">
         </div>
         <h3>Hestia</h3>
-        <p class="meta"><span class="chip team">Team</span>UWB Hacks 2026. Role: product, interface and real-time UX</p>
+        <p class="meta"><span class="chip team">Team of 4</span>UWB Hacks 2026. Role: product, interface and real-time UX</p>
         <p class="desc">Hestia is a phone app our team built that runs Google's Gemma model on the device to check whether calls, images, videos and texts are real or AI generated.</p>
+        <p class="tools"><span>Built with</span> React Native, TypeScript, iOS CallKit, WebRTC, Whisper, Gemma, Supabase</p>
+        <p class="private">Source code is private. Available on request.</p>
       </article>
 
       <article>
@@ -92,6 +109,7 @@
         <h3>SPU Hackathon Portal</h3>
         <p class="meta"><span class="chip solo">Individual</span>Role: full stack developer</p>
         <p class="desc">The SPU Hackathon Portal is a web app I built where participants, judges, volunteers and admins handle check-in, judging and scores in one place.</p>
+        <p class="tools"><span>Built with</span> React, TypeScript, Tailwind, Vite, Hono, Drizzle ORM, Cloudflare Workers and D1</p>
         <a class="code-link" href="https://github.com/denjiaki/spu-hackathon-portal">See the code on GitHub</a>
       </article>
 
@@ -102,6 +120,7 @@
         <h3>Minecraft NeoForge Ports</h3>
         <p class="meta"><span class="chip solo">Individual</span>Role: developer</p>
         <p class="desc">These are unofficial ports I made of the Tinkers' Construct, Mantle and Warium mods to NeoForge 1.21.1.</p>
+        <p class="tools"><span>Built with</span> Java, NeoForge 1.21.1, Gradle</p>
         <a class="code-link" href="https://github.com/denjiaki/tinkers-construct-neoforge-1.21.1">See the code on GitHub</a>
       </article>
 
