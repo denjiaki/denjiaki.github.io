@@ -238,3 +238,10 @@ footer {
 .private { color: var(--muted); font-style: italic; }
 .contrib { margin: 0 0 16px; padding-left: 1.2em; max-width: 62ch; }
 .contrib li { margin-bottom: 6px; }
+
+/* MILO cover drawn in the page */
+.cover { position: relative; aspect-ratio: 16 / 10; container-type: inline-size; }
+.cover svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.cover-text { position: absolute; left: 6.7%; bottom: 10.7%; color: #fff; }
+.cover-text strong { display: block; font-family: var(--display); font-weight: 800; font-size: 13cqw; line-height: .9; letter-spacing: -0.045em; }
+.cover-text span { display: block; margin-top: 2cqw; font-size: 2.4cqw; color: #dfe1ff; }
