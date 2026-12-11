@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 
@@ -35,6 +35,7 @@
         <h3>Margin</h3>
         <p class="employer">AI Software Engineering Intern, Scio Consulting International</p>
         <p class="dates">June to September 2026</p>
+        <p class="company">Scio is a nearshore software development company. Its engineers in Mexico and Latin America build web, mobile and cloud software for clients in the US and Canada.</p>
         <p class="meta"><span class="chip solo">Individual</span></p>
         <p class="desc">I built Margin, an internal tool that collects team survey data on developer productivity based on Microsoft's SPACE framework for development.</p>
         <ul class="contrib">
@@ -64,6 +65,7 @@
         <p class="meta"><span class="chip solo">Individual</span>Role: creator and developer</p>
         <p class="desc">Fleet Guard is a Paseo plugin I built that keeps Claude Code sessions going past their limits by handing the work to another model, then returning it to Claude after a cooldown.</p>
         <p class="tools"><span>Built with</span> Node.js, TypeScript, C#, PowerShell</p>
+        <details class="more"><summary>More details</summary><p>Fleet Guard watches Claude tasks inside Paseo. When a task hits a real quota or session limit, it passes the unfinished work, the recent timeline and the workspace to a fallback provider such as Codex, Cursor, Copilot or a model running on the same PC.</p><p>I built the plugin panel, the handoff logic and the settings for choosing providers and their order. After a cooldown it can return the job to Claude, and a status tool shows each handoff.</p></details>
         <a class="code-link" href="https://github.com/denjiaki/fleet-guard">See the code on GitHub</a>
       </article>
 
@@ -76,6 +78,7 @@
         <p class="desc">Nova is an AI companion mod for Minecraft 1.21.1 that I grew from the open-source Steve AI project, where players give it plain requests like farming, building or guarding.</p>
         <p class="status"><span>Status</span> Early public preview. Working today: mining, gathering and delivery, recursive crafting, multi-floor farming, building, bodyguard combat and fleet-wide commands. It is field tested in a development world with about 220 mods.</p>
         <p class="tools"><span>Built with</span> Java, NeoForge 1.21.1, Gradle, LLM planning through Groq, OpenAI, Gemini or a local model</p>
+        <details class="more"><summary>More details</summary><p>Players talk to Nova through an in-game panel or commands. Clear requests run directly, and open-ended ones are planned by a language model.</p><p>I built its task queue, storage and zone memory, recursive crafting planner, farming and building jobs, and combat behavior, plus adapters that work with other mods without crashing when they are missing.</p></details>
         <p class="private">Source code is private. Available on request.</p>
       </article>
 
@@ -106,6 +109,7 @@
         <p class="desc">MILO, the Multimodal Intelligent LLM Operator, is our capstone home robot, where I work on the rover's conversation and AI vision, help with the mobile app, and am taking over the home assistant server.</p>
         <p class="status"><span>Status</span> In progress. The team of five computer science and five engineering students has defined the rover's features on a shared board and split them by owner.</p>
         <p class="tools"><span>Built with</span> ROS2, LIDAR, computer vision, LLMs, Home Assistant OS, mobile app</p>
+        <details class="more"><summary>More details</summary><p>MILO is a rover that moves around the home, sees with a camera and LIDAR, and talks with the people living there. The team splits the work into vision, movement and sensors on ROS2, conversation, open-ended tasks, a mobile app and a Home Assistant OS server.</p><p>My part is the language model and AI vision side: understanding what the rover sees and hears and turning it into conversation and actions.</p></details>
         <p class="private">Source code is private. Available on request.</p>
       </article>
 
@@ -117,6 +121,7 @@
         <p class="meta"><span class="chip team">Team of 4</span>UWB Hacks 2026. Role: product, interface and real-time UX</p>
         <p class="desc">Hestia is a phone app our team built that runs Google's Gemma model on the device to check whether calls, images, videos and texts are real or AI generated.</p>
         <p class="tools"><span>Built with</span> React Native, TypeScript, iOS CallKit, WebRTC, Whisper, Gemma, Supabase</p>
+        <details class="more"><summary>More details</summary><p>Hestia is an iPhone app that listens to incoming calls in real time and warns you when the voice is not human. It combines three checks: a voice classifier, Whisper transcription of what is said, and Gemma reading the transcript for scam patterns.</p><p>Everything runs on the phone, so no audio leaves the device. I led the product and interface, including the real-time call screen and warnings.</p></details>
         <p class="private">Source code is private. Available on request.</p>
       </article>
 
@@ -128,6 +133,7 @@
         <p class="meta"><span class="chip solo">Individual</span>Role: full stack developer</p>
         <p class="desc">The SPU Hackathon Portal is a web app I built where participants, judges, volunteers and admins handle check-in, judging and scores in one place.</p>
         <p class="tools"><span>Built with</span> React, TypeScript, Tailwind, Vite, Hono, Drizzle ORM, Cloudflare Workers and D1</p>
+        <details class="more"><summary>More details</summary><p>Each role gets its own view. Participants see announcements, their badge QR code and their score feedback. Judges follow a judging route, scan table QR codes and score with the official rubric. Admins run check-in, manage projects and tables, and publish scores.</p><p>I built the whole app, front end and back end, with role-based access checked on the server for every request.</p></details>
         <a class="code-link" href="https://github.com/denjiaki/spu-hackathon-portal">See the code on GitHub</a>
       </article>
 
@@ -139,6 +145,7 @@
         <p class="meta"><span class="chip solo">Individual</span>Role: developer</p>
         <p class="desc">These are unofficial ports I made of the Tinkers' Construct, Mantle and Warium mods to NeoForge 1.21.1.</p>
         <p class="tools"><span>Built with</span> Java, NeoForge 1.21.1, Gradle</p>
+        <details class="more"><summary>More details</summary><p>I moved these mods to Minecraft 1.21.1 on the NeoForge loader. That meant updating their code to the newer Minecraft and NeoForge APIs and getting each one to build and load.</p><p>Mantle is the shared library that Tinkers' Construct depends on, so the two were ported together.</p></details>
         <a class="code-link" href="https://github.com/denjiaki/tinkers-construct-neoforge-1.21.1">See the code on GitHub</a>
       </article>
 

@@ -245,3 +245,9 @@ footer {
 .cover-text { position: absolute; left: 6.7%; bottom: 10.7%; color: #fff; }
 .cover-text strong { display: block; font-family: var(--display); font-weight: 800; font-size: 13cqw; line-height: .9; letter-spacing: -0.045em; }
 .cover-text span { display: block; margin-top: 2cqw; font-size: 2.4cqw; color: #dfe1ff; }
+
+.feature .company { color: var(--muted); margin: 0 0 16px; max-width: 62ch; }
+.more { margin: 0 0 14px; max-width: 62ch; }
+.more summary { cursor: pointer; font-weight: 600; color: var(--ultra); }
+@media (prefers-color-scheme: dark) { .more summary { color: var(--node); } }
+.more p { margin: 10px 0 0; }
